@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>NOVA · Друк маркування 100×100 мм · Code 128</title>
+<style>
+:root{--ink:#182436;--muted:#657184;--line:#dfe5ed;--soft:#f5f7fa;--red:#e52834;--redHover:#c91e29;--green:#16824e;--radius:14px;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;}
+*{box-sizing:border-box}body{margin:0;background:#f1f3f6;color:var(--ink)}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}.top{background:white;border-bottom:1px solid var(--line);padding:17px 28px}.top-inner{max-width:1320px;margin:auto;display:flex;align-items:center;gap:13px}.brand{color:var(--red);font-weight:950;letter-spacing:-1.8px;font-size:26px}.separator{height:27px;width:1px;background:#d7dce5}.top-title{font-size:17px;font-weight:750}.tag{margin-left:auto;font-size:12px;color:#526074;background:#f1f3f7;padding:7px 10px;border-radius:9px}.page{max-width:1320px;margin:25px auto;padding:0 22px 55px;display:grid;grid-template-columns:minmax(400px,1fr) minmax(420px,580px);gap:23px;align-items:start}.panel{border:1px solid var(--line);border-radius:var(--radius);background:white;box-shadow:0 6px 24px #1d29400a;overflow:hidden}.panel-header{padding:21px 23px;border-bottom:1px solid var(--line)}.panel-header h1,.panel-header h2{font-size:18px;margin:0 0 5px;letter-spacing:-.4px}.sub{font-size:13px;color:var(--muted);line-height:1.5}.content{padding:22px 23px}.section-heading{font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:800;color:#778499;margin:0 0 13px}.field{display:flex;flex-direction:column;gap:6px;min-width:0}.field label{font-size:12px;color:#435166;font-weight:750}.field input,.field textarea,.field select{border:1px solid #d7dfe8;border-radius:9px;padding:11px 12px;background:#fff;color:#172238;outline:none;min-height:42px;width:100%;transition:.15s}.field textarea{resize:vertical;min-height:70px}.field input:focus,.field textarea:focus,.field select:focus{border-color:#768ba4;box-shadow:0 0 0 3px #768ba421}.field .helper{font-size:11px;color:#7a8595}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gap{height:19px}.line{height:1px;background:var(--line);margin:20px 0}.input-code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:16px!important;font-weight:700;letter-spacing:.2px}.btn{border:1px solid #d7dfe8;border-radius:9px;padding:11px 13px;min-height:41px;background:#fff;color:#253047;font-size:13px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:.15s}.btn:hover{background:#f7f9fb}.btn-primary{background:var(--red);border-color:var(--red);color:#fff}.btn-primary:hover{background:var(--redHover)}.btn-dark{background:#1d2a3b;border-color:#1d2a3b;color:#fff}.btn-dark:hover{background:#2b3b50}.btn-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.btn-grow{flex:1}.hint-box{font-size:12px;line-height:1.55;background:#f4f7fc;border:1px solid #e3eaf5;border-radius:9px;padding:12px;color:#526277}.hint-box strong{color:#203149}.uploadbox{display:grid;grid-template-columns:1fr 1fr;gap:10px}.input-hide{display:none}.preview-row{display:flex;gap:10px;align-items:center;margin-top:10px}.source-thumb{height:62px;width:88px;object-fit:contain;background:#eef2f5;border:1px solid var(--line);border-radius:7px;display:none}.ocr-output{display:none;margin-top:13px}.ocr-output textarea{min-height:82px;max-height:160px;font-size:12px}.candidate-list{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.chip{border-radius:8px;border:1px solid #d6dfe9;background:#f8fafc;color:#2d4058;padding:6px 9px;font:700 12px ui-monospace,monospace;max-width:100%;overflow-wrap:anywhere}.chip:hover{border-color:#d52632;background:#fff3f4}.status{min-height:16px;font-size:12px;color:#667589;margin-top:7px;line-height:1.5}.status[data-kind="error"]{color:#b4232c}.status[data-kind="good"]{color:#117647}.batchdetails{border:1px solid var(--line);border-radius:10px;overflow:hidden}.batchdetails summary{padding:12px 13px;font-size:13px;font-weight:750;cursor:pointer;background:#f7f9fb}.batchdetails .inside{padding:14px}.sticky{position:sticky;top:18px}.preview-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.sizepill{border:1px solid #dce5ed;color:#526075;border-radius:20px;padding:6px 10px;font-weight:750;font-size:12px;background:#f5f8fb;white-space:nowrap}.preview-space{background:repeating-linear-gradient(45deg,#eff2f6,#eff2f6 9px,#f4f6f9 9px,#f4f6f9 18px);padding:27px 15px 30px;display:flex;justify-content:center;align-items:flex-start;overflow:auto}.paper-wrap{filter:drop-shadow(0px 7px 14px #18243725)}.preview-actions{padding:15px 20px 19px;border-top:1px solid var(--line)}.warning{font-size:12px;color:#a85b00;margin:10px 0 0;line-height:1.5;display:none}.counter{font-size:12px;color:var(--muted)}.footerhelp{font-size:11px;color:#66758a;line-height:1.6;margin-top:13px}.tiny{font-size:11px;color:#8391a2}.control-icon{width:16px;height:16px;flex:none}.label{width:100mm;height:100mm;background:#fff;color:#111;font-family:Arial,Helvetica,sans-serif;padding:4mm;display:flex;flex-direction:column;overflow:hidden;border:1px solid #f0f0f0}.l-top{display:flex;align-items:center;justify-content:space-between;min-height:9.5mm;gap:2mm;border-bottom:.45mm solid black;padding-bottom:1.5mm}.l-logo{font-size:23pt;font-weight:950;letter-spacing:-2px;color:#df1e2d;line-height:1}.l-top-meta{text-align:right;font-size:6.7pt;line-height:1.25;font-weight:700;max-width:51mm}.l-bar{margin-top:2.1mm;flex:none;display:flex;flex-direction:column;align-items:stretch}.l-bar-title{font-size:7pt;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:#4c4c4c}.l-svg{display:block;width:100%;height:18mm;margin-top:1mm}.l-id{text-align:center;font-size:13pt;font-family:Arial,Helvetica,sans-serif;font-weight:800;letter-spacing:.4px;line-height:1.1;margin-top:0.5mm;overflow-wrap:anywhere;max-height:9mm;overflow:hidden}.l-route{margin-top:2mm;display:grid;grid-template-columns:1fr 1.15fr;gap:2mm;border-top:.45mm solid #111;border-bottom:.45mm solid #111;padding:2mm 0;min-height:13mm}.l-route>div:first-child{border-right:.25mm solid #999;padding-right:2mm}.l-k{font-size:6.5pt;color:#454545;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.75mm}.l-route-v{font-size:12.3pt;font-weight:800;line-height:1.15;max-height:9.7mm;overflow:hidden;overflow-wrap:anywhere}.l-route-v.small{font-size:10pt}.l-grid{display:grid;grid-template-columns:1fr 1fr;gap:2mm 3mm;padding-top:2.2mm;min-height:20mm;flex:0 0 auto;grid-template-rows:7.5mm 8.5mm;align-content:start}.l-cell{min-width:0;max-height:8.5mm;overflow:hidden}.l-v{font-size:9.2pt;font-weight:800;overflow-wrap:anywhere;line-height:1.15}.l-bottom{border-top:.4mm solid black;display:grid;grid-template-columns:1.15fr .65fr .55fr;gap:1.5mm;padding-top:2mm;margin-top:auto}.l-footer-v{font-size:10.4pt;font-weight:800;overflow-wrap:anywhere;line-height:1.1}.l-notes{font-size:7pt;margin-top:1.7mm;line-height:1.2;max-height:6mm;overflow:hidden;overflow-wrap:anywhere}.l-foot{font-size:6pt;color:#555;text-align:right;margin-top:1mm}.l-svg rect{shape-rendering:crispEdges}.error-paper{width:100mm;height:100mm;display:flex;align-items:center;justify-content:center;padding:20mm;background:white;text-align:center;color:#b92330}.print-root{display:none}.validation{display:none;color:#b4232c;font-size:12px;line-height:1.4;margin:6px 0}.validation.show{display:block}
+@media(max-width:1050px){.page{grid-template-columns:1fr;max-width:740px}.sticky{position:static}.preview-space{padding:20px 8px}.tag{display:none}}@media(max-width:540px){.page{padding:0 10px 30px;margin:12px auto;gap:13px}.top{padding:12px 15px}.top-title{font-size:14px}.panel-header{padding:16px}.content{padding:16px}.two,.three{grid-template-columns:1fr}.label{transform:scale(.8);transform-origin:top center}.paper-wrap{height:80mm;width:100%;display:flex;justify-content:center}.preview-space{padding:20px 3px}.preview-actions .btn{flex:1}}
+@page{size:100mm 100mm;margin:0}
+@media print{
+html,body{margin:0!important;padding:0!important;width:100mm!important;background:white!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.top,.page{display:none!important}.print-root{display:block!important;width:100mm;margin:0;padding:0}
+.print-root .label{width:100mm!important;height:100mm!important;box-sizing:border-box!important;box-shadow:none!important;border:0!important;border-radius:0!important;transform:none!important;break-after:page;page-break-after:always;break-inside:avoid;page-break-inside:avoid;margin:0!important}
+.print-root .label:last-child{break-after:auto;page-break-after:auto}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-inner"><div class="brand">NOVA</div><div class="separator"></div><div class="top-title">Генератор транспортних маркувань</div><div class="tag">100 × 100 мм · Code 128 · друк із браузера</div></div></header>
+<main class="page" id="app">
+<section class="panel">
+<div class="panel-header"><h1>Дані для маркування</h1><div class="sub">Введіть номер вручну або розпізнайте його із зображення. Етикетка формується автоматично.</div></div>
+<div class="content">
+<div class="section-heading">01 · Ідентифікатор відправлення</div>
+<div class="field"><label for="shipment">Номер відправлення / вміст штрихкоду *</label><input class="input-code" id="shipment" maxlength="80" placeholder="Наприклад, 5901234567890" autocomplete="off" spellcheck="false"><div class="helper">Code 128 підтримує цифри, латинські літери та стандартні ASCII-символи. Кирилиця в самому штрихкоді не підтримується.</div></div>
+<div id="codeError" class="validation" role="alert"></div>
+<div class="gap"></div><div class="section-heading">02 · Розпізнавання із зображення</div>
+<div class="uploadbox"><button class="btn" type="button" id="fileBtn">📁 Вибрати фото / скриншот</button><button class="btn" type="button" id="cameraBtn">📷 Зробити фото</button></div>
+<input type="file" class="input-hide" id="imageFile" accept="image/*"><input type="file" class="input-hide" id="cameraFile" accept="image/*" capture="environment">
+<div class="preview-row"><img class="source-thumb" id="sourceThumb" alt="Завантажене фото"><div style="flex:1"><button class="btn btn-dark" type="button" id="recognizeBtn" disabled>⌕ Розпізнати номер / текст</button><div class="status" id="ocrStatus" aria-live="polite">Для розпізнавання тексту OCR потрібне інтернет-з'єднання. Друк Code 128 працює офлайн.</div></div></div>
+<div class="ocr-output" id="ocrOutput"><div class="field"><label for="ocrText">Розпізнаний текст (можна редагувати)</label><textarea id="ocrText" spellcheck="false"></textarea></div><div class="helper" style="margin-top:9px;font-size:11px;color:#68768a">Оберіть правильний номер зі знайдених фрагментів:</div><div id="candidates" class="candidate-list"></div></div>
+<div class="line"></div><div class="section-heading">03 · Дані етикетки</div>
+<div class="two"><div class="field"><label for="cityFrom">Місто відправлення</label><input id="cityFrom" placeholder="Київ"></div><div class="field"><label for="cityTo">Місто призначення</label><input id="cityTo" placeholder="Варшава"></div></div>
+<div class="gap" style="height:12px"></div><div class="two"><div class="field"><label for="sender">Відправник</label><input id="sender" placeholder="ПІБ / компанія"></div><div class="field"><label for="recipient">Отримувач</label><input id="recipient" placeholder="ПІБ / компанія"></div></div>
+<div class="gap" style="height:12px"></div><div class="two"><div class="field"><label for="division">Відділення / депо призначення</label><input id="division" placeholder="Відділення №5"></div><div class="field"><label for="service">Тип послуги</label><select id="service"><option value="Доставка">Доставка</option><option value="Адресна доставка">Адресна доставка</option><option value="Повернення">Повернення</option><option value="Зберігання">Зберігання</option><option value="Транзит">Транзит</option></select></div></div>
+<div class="gap" style="height:12px"></div><div class="three"><div class="field"><label for="place">Місце</label><input id="place" placeholder="1/1" value="1/1"></div><div class="field"><label for="weight">Вага, кг</label><input id="weight" placeholder="2.50" inputmode="decimal"></div><div class="field"><label for="dateField">Дата</label><input type="date" id="dateField"></div></div>
+<div class="gap" style="height:12px"></div><div class="field"><label for="notes">Примітка (необов'язково)</label><input id="notes" maxlength="140" placeholder="Коментар до відправлення"></div>
+<div class="line"></div>
+<details class="batchdetails" id="batchDetail"><summary>Масовий друк декількох маркувань</summary><div class="inside"><div class="field"><label for="batchCodes">Один номер у кожному рядку</label><textarea id="batchCodes" placeholder="5901234567890&#10;5901234567891&#10;5901234567892" spellcheck="false"></textarea><div class="helper">Якщо список заповнений, буде сформовано окрему етикетку 100×100 мм для кожного номера. Решта полів спільні.</div></div></div></details>
+<div class="gap"></div><div class="btn-row"><button type="button" class="btn" id="sampleBtn">Заповнити приклад</button><button type="button" class="btn" id="clearBtn">Очистити форму</button></div>
+</div></section>
+<section class="panel sticky"><div class="panel-header"><div class="preview-head"><div><h2>Попередній перегляд</h2><div class="sub">Етикетка в реальному розмірі</div></div><span class="sizepill">100 × 100 мм</span></div></div>
+<div class="preview-space"><div class="paper-wrap" id="previewWrap"></div></div>
+<div class="preview-actions"><div class="btn-row"><button class="btn btn-primary btn-grow" id="printBtn" type="button">🖨️ Друкувати маркування</button></div><div class="status" id="printStatus" aria-live="polite"></div><div class="warning" id="densityWarning"></div><div class="footerhelp">У вікні друку виберіть принтер етикеток, носій <strong>100×100 мм</strong>, масштаб <strong>100%</strong>, поля <strong>0</strong>, вимкніть колонтитули. Для термопринтера переконайтеся, що в драйвері створено такий самий розмір паперу.</div><div class="tiny" style="margin-top:8px">Кодування Code 128 вбудоване в файл; зовнішні бібліотеки для генерації не потрібні.</div></div></section>
+</main>
+<div class="print-root" id="printRoot" aria-hidden="true"></div>
+<script>
+'use strict';
+// CODE 128 module widths, 0..106, derived from canonical Code 128 symbols.
+// Each digit gives the alternating width of dark bar / light space; last stop bar is 7th value.
+const CODE128_WIDTHS = ["212222","222122","222221","121223","121322","131222","122213","122312","132212","221213","221312","231212","112232","122132","122231","113222","123122","123221","223211","221132","221231","213212","223112","312131","311222","321122","321221","312212","322112","322211","212123","212321","232121","111323","131123","131321","112313","132113","132311","211313","231113","231311","112133","112331","132131","113123","113321","133121","313121","211331","231131","213113","213311","213131","311123","311321","331121","312113","312311","332111","314111","221411","431111","111224","111422","121124","121421","141122","141221","112214","112412","122114","122411","142112","142211","241211","221114","413111","241112","134111","111242","121142","121241","114212","124112","124211","411212","421112","421211","212141","214121","412121","111143","111341","131141","114113","114311","411113","411311","113141","114131","311141","411131","211412","211214","211232","2331112"];
+const $=id=>document.getElementById(id);
+const ids=['shipment','cityFrom','cityTo','sender','recipient','division','service','place','weight','dateField','notes','batchCodes'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const clean=s=>String(s||'').trim();
+const cleanCode=s=>clean(s).replace(/\s+/g,'');
+const state={image:null,imageUrl:null,ocrWorker:null};
+let renderQueued=false;
+
+function encode128(value){
+  if(!value)throw Error('Введіть номер відправлення.');
+  if(!/^[\x20-\x7E]+$/.test(value))throw Error('Для Code 128 використовуйте латинські літери, цифри та ASCII-символи без кирилиці.');
+  if(value.length>72)throw Error('Номер надто довгий для надійного друку на етикетці 100×100 мм (макс. 72 символи).');
+  const codes=[];
+  let i=0,mode=/^\d{4,}/.test(value)?'C':'B';
+  codes.push(mode==='C'?105:104);
+  while(i<value.length){
+    if(mode==='C'){
+      if(i+1<value.length && /^\d{2}$/.test(value.slice(i,i+2))){codes.push(Number(value.slice(i,i+2)));i+=2}
+      else{codes.push(100);mode='B'}
+    }else{
+      const digitRun=(value.slice(i).match(/^\d+/)||[''])[0];
+      if(digitRun.length>=4){codes.push(99);mode='C'}
+      else{codes.push(value.charCodeAt(i)-32);i++}
+    }
+  }
+  let checksum=codes[0];for(let k=1;k<codes.length;k++)checksum+=codes[k]*k;
+  codes.push(checksum%103,106);
+  return codes;
+}
+function codeSvg(code){
+ const parts=encode128(code);
+ const quiet=11;
+ let x=quiet,rects=[];
+ for(let n=0;n<parts.length;n++){
+  let bars=CODE128_WIDTHS[parts[n]];
+  if(!bars)throw Error('Некоректний символ Code 128');
+  let isBar=true;
+  for(const width of bars){
+    if(isBar)rects.push(`<rect x="${x}" y="0" width="${width}" height="58" fill="black"/>`);
+    x+=Number(width);isBar=!isBar;
+  }
+ }
+ const total=x+quiet;
+ return {svg:`<svg class="l-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${total} 58" preserveAspectRatio="none" role="img" aria-label="Штрихкод Code 128: ${esc(code)}"><rect width="${total}" height="58" fill="white"/>${rects.join('')}</svg>`,moduleMm:92/total,symbols:parts.length};
+}
+function labelHtml(code,data){
+ const barcode=codeSvg(code);
+ const val=(name,dash='—')=>esc(data[name]||dash);
+ return {markup:`<article class="label">
+  <div class="l-top"><div class="l-logo">NOVA</div><div class="l-top-meta">ТРАНСПОРТНЕ МАРКУВАННЯ<br>${esc(data.dateField||'')}</div></div>
+  <div class="l-bar"><div class="l-bar-title">Штрихкод / Code 128</div>${barcode.svg}<div class="l-id">${esc(code)}</div></div>
+  <div class="l-route"><div><div class="l-k">Відправлення з</div><div class="l-route-v small">${val('cityFrom')}</div></div><div><div class="l-k">Призначення</div><div class="l-route-v">${val('cityTo')}</div></div></div>
+  <div class="l-grid"><div class="l-cell"><div class="l-k">Відправник</div><div class="l-v">${val('sender')}</div></div><div class="l-cell"><div class="l-k">Отримувач</div><div class="l-v">${val('recipient')}</div></div><div class="l-cell" style="grid-column:span 2"><div class="l-k">Відділення / депо</div><div class="l-v">${val('division')}</div></div></div>
+  <div class="l-bottom"><div><div class="l-k">Послуга</div><div class="l-footer-v">${val('service')}</div></div><div><div class="l-k">Місце</div><div class="l-footer-v">${val('place')}</div></div><div><div class="l-k">Вага, кг</div><div class="l-footer-v">${val('weight')}</div></div></div>
+  ${data.notes?`<div class="l-notes">${esc(data.notes)}</div>`:''}
+  <div class="l-foot">CODE 128 · 100 × 100 мм</div>
+ </article>`,moduleMm:barcode.moduleMm};
+}
+function getData(){const data={};for(const id of ids)data[id]=clean($(id).value);return data;}
+function getCodes(data){
+ const batch=data.batchCodes.split(/[\r\n]+/).map(cleanCode).filter(Boolean);
+ return batch.length?batch:[cleanCode(data.shipment)];
+}
+function update(){
+ const data=getData(), codes=getCodes(data);
+ $('printRoot').innerHTML='';$('previewWrap').innerHTML='';
+ const err=$('codeError'),warn=$('densityWarning');err.classList.remove('show');warn.style.display='none';
+ $('printStatus').textContent='';
+ try{
+  if(codes.length>150)throw Error('Для одного друку підтримується максимум 150 етикеток.');
+  const labels=codes.map(code=>labelHtml(code,data));
+  $('previewWrap').innerHTML=labels[0].markup;
+  $('printRoot').innerHTML=labels.map(l=>l.markup).join('');
+  const min=Math.min(...labels.map(l=>l.moduleMm));
+  if(min<0.24){warn.textContent=`Увага: вузький штрих (${min.toFixed(2)} мм) для довгого номера. Деякі 203 dpi принтери або сканери можуть читати його ненадійно. Рекомендуємо коротший номер чи принтер 300 dpi.`;warn.style.display='block'}
+  $('printBtn').disabled=false;
+  if(codes.length>1){$('printStatus').textContent=`Підготовлено етикеток: ${codes.length}. Кожна друкується на окремій сторінці 100×100 мм.`}
+ }catch(e){
+  $('printBtn').disabled=true;
+  err.textContent=e.message;err.classList.add('show');
+  $('previewWrap').innerHTML='<div class="error-paper">Вкажіть коректний номер, щоб побачити маркування</div>';
+ }
+}
+function scheduleUpdate(){if(renderQueued)return;renderQueued=true;requestAnimationFrame(()=>{renderQueued=false;update()})}
+for(const id of ids)$(id).addEventListener('input',scheduleUpdate);
+$('dateField').value=new Date().toLocaleDateString('en-CA');
+$('printBtn').addEventListener('click',()=>{
+  update();if($('printBtn').disabled)return;
+  window.print();
+});
+$('sampleBtn').addEventListener('click',()=>{
+  const sample={shipment:'5901234567890',cityFrom:'Київ',cityTo:'Варшава',sender:'ТОВ Приклад',recipient:'Іван Петренко',division:'Відділення №5',service:'Доставка',place:'1/1',weight:'2.50',notes:'Тестовий зразок — не для реального відправлення',batchCodes:''};
+  Object.entries(sample).forEach(([key,value])=>$(key).value=value);update();
+});
+$('clearBtn').addEventListener('click',()=>{
+ for(const id of ids){if(id==='service')$(id).value='Доставка';else if(id==='dateField')$(id).value=new Date().toLocaleDateString('en-CA');else if(id==='place')$(id).value='1/1';else $(id).value=''}
+ $('ocrOutput').style.display='none';$('sourceThumb').style.display='none';$('ocrStatus').textContent='Дані очищено.';
+ $('candidates').innerHTML='';$('imageFile').value='';$('cameraFile').value='';state.image=null;update();
+});
+function status(text,kind=''){const s=$('ocrStatus');s.textContent=text;s.dataset.kind=kind}
+async function prepareImage(file){
+ if(!file)return;
+ if(!file.type.startsWith('image/')){status('Оберіть файл зображення (JPG, PNG, WEBP тощо).','error');return}
+ if(file.size>18*1024*1024){status('Зображення має бути меншим за 18 МБ.','error');return}
+ if(state.imageUrl)URL.revokeObjectURL(state.imageUrl);
+ state.imageUrl=URL.createObjectURL(file);
+ state.image=file;
+ $('sourceThumb').src=state.imageUrl;$('sourceThumb').style.display='block';$('recognizeBtn').disabled=false;
+ $('ocrOutput').style.display='none';status('Зображення готове. Натисніть «Розпізнати номер / текст».');
+}
+$('fileBtn').addEventListener('click',()=>$('imageFile').click());
+$('cameraBtn').addEventListener('click',()=>$('cameraFile').click());
+$('imageFile').addEventListener('change',e=>prepareImage(e.target.files[0]));
+$('cameraFile').addEventListener('change',e=>prepareImage(e.target.files[0]));
+document.addEventListener('paste',e=>{
+ const f=Array.from(e.clipboardData?.files||[]).find(f=>f.type.startsWith('image/'));
+ if(f){e.preventDefault();prepareImage(f)}
+});
+function findCandidates(raw){
+ const wordList=String(raw).toUpperCase().match(/[A-Z0-9][A-Z0-9._\/-]{5,79}/g)||[];
+ const unique=[...new Set(wordList.map(x=>x.replace(/^[._\/-]+|[._\/-]+$/g,'')))];
+ return unique.filter(s=>s.length>=6 && /^[\x20-\x7E]+$/.test(s)).sort((a,b)=>{
+  const score=s=>Number(/\d/.test(s))*5+Number(/[A-Z]/.test(s))*2+Math.min(s.length,20)/10;
+  return score(b)-score(a);
+ }).slice(0,30);
+}
+function showCandidates(raw,preferred){
+ $('ocrOutput').style.display='block';$('ocrText').value=raw||'';
+ const matches=[...new Set([...(preferred||[]),...findCandidates(raw)])];
+ const root=$('candidates');root.innerHTML='';
+ if(!matches.length){root.textContent='Автоматично номер не знайдено. Можна скопіювати потрібний фрагмент із тексту вище.';return}
+ matches.forEach(v=>{const btn=document.createElement('button');btn.className='chip';btn.type='button';btn.textContent=v;btn.title='Поставити цей номер у штрихкод';btn.addEventListener('click',()=>{$('shipment').value=v;update();status('Номер перенесено в поле маркування.','good')});root.appendChild(btn)});
+}
+$('ocrText').addEventListener('input',()=>showCandidates($('ocrText').value));
+async function imageForNativeDetector(file){return await createImageBitmap(file)}
+async function nativeBarcode(file){
+ if(!('BarcodeDetector' in window))return [];
+ try{
+  const formats=await BarcodeDetector.getSupportedFormats();
+  if(!formats.includes('code_128'))return [];
+  const detector=new BarcodeDetector({formats:['code_128']});
+  const bitmap=await imageForNativeDetector(file);
+  try{return (await detector.detect(bitmap)).map(b=>b.rawValue).filter(v=>/^[\x20-\x7E]+$/.test(v))}
+  finally{bitmap.close?.()}
+ }catch(e){return []}
+}
+async function loadOCR(){
+ if(window.Tesseract)return;
+ const script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';script.async=true;
+ await new Promise((resolve,reject)=>{script.onload=resolve;script.onerror=()=>reject(Error('Не вдалося завантажити OCR-бібліотеку. Перевірте інтернет.'));document.head.appendChild(script)});
+ if(!window.Tesseract)throw Error('OCR-бібліотека недоступна.');
+}
+$('recognizeBtn').addEventListener('click',async()=>{
+ if(!state.image)return;
+ $('recognizeBtn').disabled=true;
+ try{
+  status('Пошук штрихкоду на зображенні…');
+  const found=await nativeBarcode(state.image);
+  if(found.length){
+   showCandidates(found.join('\n'),found);
+   $('shipment').value=found[0];update();
+   status(`Штрихкод зчитано автоматично (${found.length}). Можна перевірити номер перед друком.`,'good');return;
+  }
+  status('Розпізнавання тексту OCR… під час першого запуску потрібно завантажити мовні дані.');
+  await loadOCR();
+  if(!state.ocrWorker){
+   state.ocrWorker=await Tesseract.createWorker('eng',1,{logger:m=>{if(m.status==='recognizing text')status(`Розпізнавання тексту: ${Math.round((m.progress||0)*100)}%`)}});
+   await state.ocrWorker.setParameters({tessedit_char_whitelist:'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_/.: #',preserve_interword_spaces:'1'});
+  }
+  const out=await state.ocrWorker.recognize(state.image);
+  const raw=out?.data?.text||'';showCandidates(raw);
+  const matches=findCandidates(raw);
+  if(matches.length===1){$('shipment').value=matches[0];update();status('Знайдено один можливий номер. Перевірте його перед друком.','good')}
+  else if(matches.length){status(`Знайдено ${matches.length} можливих фрагментів. Натисніть правильний номер.`,'good')}
+  else status('Розпізнавання завершено, але відповідного номера не знайдено. Можна ввести його вручну.');
+ }catch(e){status('Помилка розпізнавання: '+e.message+' Штрихкод можна створити вручну без інтернету.','error')}
+ finally{$('recognizeBtn').disabled=false}
+});
+window.addEventListener('beforeprint',update);
+update();
+</script>
+</body>
+</html>
